@@ -1,0 +1,14 @@
+CONTENT GENERATION
+Research tool (text based) - content despcription ,stories,script,ideas,rephrase.
+image generation tool: to create scene wise image of script.
+Audio Tool - Elvenlabs
+Video Tool
+Audio For Free
+-Elevenlabs
+        1.word limit 1000 - Divide Scene into 500
+        2.Chatgpt/gemini/claude deepseek (text or research tool)
+        3.Must mention relevant keyword in prompt -"Experssion","Scene","Emotion,"tones"
+        4.Generate audio into chuncks / portion
+        5.do not sig ing
+        6.Download each audio timely
+ 
